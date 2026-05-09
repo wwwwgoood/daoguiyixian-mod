@@ -1,0 +1,10 @@
+{
+  "id": "MyMod",
+  "name": "游老爷模组",
+  "version": "1.0.0",
+  "author": "nb",
+  "description": "添加一张名为游老爷的自定义卡牌。",
+  "has_pck": true,
+  "has_dll": true,
+  "affects_gameplay": true
+}
